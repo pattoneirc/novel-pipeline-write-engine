@@ -81,4 +81,4 @@ pytest tests/ -v
 
 ---
 
-> 当前：Phase 2.5 已完成，下一步 Phase 3 工具增强。
+> 当前：v0.4.5 Guard Truth Source Fix 已完成。下一步建议进入 v0.4.6 Voice Pack / Language Pack 增强，或 v0.5.0 Web UI / Agent 编排增强。

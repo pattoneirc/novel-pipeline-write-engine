@@ -136,7 +136,7 @@ GUARD_RUNNERS = {
     "hallucination_guard": ("hallucination_guard", "run_hallucination_check"),
     "scene_delta_guard": ("scene_delta_guard", "run_scene_delta_check"),
     "padding_guard": ("padding_guard", "run_padding_check"),
-    "anti_ai_guard": ("anti_ai_guard", "run_anti_ai_check"),
+    "anti_ai_guard": ("anti_ai_patterns", "run_anti_ai_check"),
     "show_dont_tell_guard": ("show_dont_tell_guard", "run_show_dont_tell_check"),
     "character_voice_guard": ("character_voice_guard", "run_character_voice_check"),
     "dialogue_beat_guard": ("dialogue_beat_guard", "run_dialogue_beat_check"),
